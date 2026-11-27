@@ -1,16 +1,17 @@
-import React from 'react';
-
-import './styles.css';
+import './styles.css'
 
 function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <body>
-        {children}
-
-      </body>
-    </html>
-  );
+	const currentTime = new Date().toLocaleString()
+	return (
+		<html lang='en'>
+			<body>
+				{children}
+				<footer>
+					<p>Page rendered on {currentTime}</p>
+				</footer>
+			</body>
+		</html>
+	)
 }
 
-export default RootLayout;
+export default RootLayout
